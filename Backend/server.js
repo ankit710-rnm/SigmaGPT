@@ -18,8 +18,10 @@ const connectDB = async () => {
 
         console.log("Connected with database");
 
-        app.listen(8080, () => {
-            console.log("Port is running on 8080");
+        const PORT = process.env.PORT || 8080;
+
+        app.listen(PORT, () => {
+            console.log(`Port is running on ${PORT}`);
         });
 
     } catch (err) {
