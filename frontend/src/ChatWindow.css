@@ -1,0 +1,145 @@
+
+.chatWindow {
+    background-color: #212121;
+    min-height: 100vh;
+    flex: 1;
+    min-width: 0;
+    margin-left: 300px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    color: #ececec;
+}
+
+/* Navbar */
+
+.navbar {
+    min-height: 60px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 25px;
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+.modelName {
+    font-size: 19px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.modelName i {
+    font-size: 12px;
+    margin-left: 8px;
+    color: #aaa;
+}
+
+.userIconDiv {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.userIconDiv i {
+    font-size: 30px;
+    color: #b4b4b4;
+    cursor: pointer;
+}
+
+/* Chat messages section */
+
+.chatMessages {
+    width: 100%;
+    max-width: 800px;
+    flex: 0 0 auto;
+    min-height: auto;
+    align-self: center;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+    overflow: visible;
+}
+
+/* Loader section */
+
+.chatContainer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Chat input section */
+
+.chatInput {
+    position: sticky;
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: auto;
+    padding: 15px 20px 10px;
+    box-sizing: border-box;
+    background-color: #212121;
+}
+
+/* Input container */
+
+.userInput {
+    width: 100%;
+    max-width: 800px;
+    min-height: 40px;
+    background-color: #303030;
+    border: 1px solid #555;
+    border-radius: 28px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 8px 12px 8px 20px;
+    box-sizing: border-box;
+}
+
+.userInput input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+.userInput input::placeholder {
+    color: #aaa;
+}
+
+#submit {
+    width: 40px;
+    height: 40px;
+    min-width: 35px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #2563eb;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+}
+
+#submit i {
+    color: white;
+    font-size: 24px;
+}
+
+#submit:hover {
+    background-color: #1d4ed8;
+}

@@ -1,0 +1,92 @@
+
+.chats {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+/* User message - RIGHT */
+.userDiv {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.userMessage {
+    background-color: #323232;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    max-width: 70%;
+    margin: 0;
+}
+
+/* GPT reply - LEFT */
+.gptDiv {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.gptMessage {
+    color: white;
+    padding: 10px 0;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Markdown formatting */
+.gptMessage p {
+    margin: 0 0 12px;
+}
+
+.gptMessage pre {
+    background-color: #2d2d2d;
+    padding: 15px;
+    border-radius: 10px;
+    overflow-x: auto;
+    max-width: 100%;
+}
+
+.gptMessage code {
+    font-family: monospace;
+}
+
+.gptMessage ul,
+.gptMessage ol {
+    padding-left: 25px;
+}
+
+.gptMessage h1,
+.gptMessage h2,
+.gptMessage h3 {
+    margin: 15px 0;
+}
+
+/* ChatGPT-style code blocks */
+.gptMessage pre {
+    background-color: #0d0d0d;
+    padding: 16px;
+    border-radius: 12px;
+    overflow-x: auto;
+    border: 1px solid #333;
+}
+
+.gptMessage pre code {
+    background: transparent;
+    font-size: 14px;
+    font-family: Consolas, monospace;
+}
+
+/* Inline code */
+.gptMessage :not(pre) > code {
+    background-color: #2f2f2f;
+    color: #e5e5e5;
+    padding: 3px 6px;
+    border-radius: 5px;
+}
